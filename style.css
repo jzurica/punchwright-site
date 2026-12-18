@@ -1,0 +1,127 @@
+:root {
+  --bg: #101317;
+  --surface: #171B21;
+  --card: #1F252E;
+  --ink: #F3F4F6;
+  --sub: #AEB6C0;
+  --amber: #F5A524;
+  --amber-deep: #F29A0B;
+  --border: rgba(255, 255, 255, 0.10);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(90% 45% at 50% 0%, #262E39 0%, #14181E 48%, #101317 100%);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+.wrap {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 40px 22px 64px;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 36px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.brand img {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+}
+.brand span {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+nav a {
+  color: var(--sub);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+nav a:hover, nav a.active { color: var(--amber); }
+h1 {
+  font-size: 38px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+h1 span { color: var(--amber); }
+h2 {
+  font-size: 20px;
+  margin: 28px 0 10px;
+  color: #FFFFFF;
+}
+p, li {
+  color: var(--sub);
+  font-size: 15.5px;
+  margin-bottom: 12px;
+}
+ul { padding-left: 20px; margin-bottom: 16px; }
+a { color: var(--amber); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+  margin: 18px 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+}
+.pill {
+  display: inline-block;
+  background: rgba(245, 165, 36, 0.14);
+  color: var(--amber);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.btn {
+  display: inline-block;
+  background: linear-gradient(180deg, #FFBE45, #F29A0B);
+  color: #1B2027;
+  font-weight: 800;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 14px;
+  font-size: 15px;
+  margin-top: 8px;
+}
+footer {
+  margin-top: 52px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  color: #7D8693;
+  font-size: 13.5px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
